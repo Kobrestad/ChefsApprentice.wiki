@@ -15,4 +15,4 @@ Gruppen har implementert CI for å forsikre kodekvalitet ved <i>merging</i>. Ett
 Foreløpig har gruppen brukt tredjeparts-APIet sitt [developer-token](https://www.themealdb.com/api.php) som er tillat for utdanningsbruk. Ved deploying av applikasjonen må en verifisert token etterspørres. Tredjepartskodebaser som er brukt, er spesifisert ved versjonsnummer, men bør gå greit å oppdatere.
 
 <h1>Integrasjon</h1>
-Dersom nye kunder ønsker å integrere applikasjonen med allerede eksisterende løsninger, ligger kildekoden vår fritt ute til å brukes. Samtidig ligger det også ute et [sql-script](https://github.com/Kobrestad/ChefsApprentice/blob/master/gruppe79.sql) som gjør at kunden selv kan sette opp sin egen database, og konfigurere applikasjonen til å bruke denne.
+Dersom nye kunder ønsker å integrere applikasjonen med allerede eksisterende løsninger, ligger kildekoden vår fritt ute til å brukes. Samtidig ligger det også ute et <a href="https://github.com/Kobrestad/ChefsApprentice/blob/master/gruppe79.sql">sql-script</a> som gjør at kunden selv kan sette opp sin egen database, og konfigurere applikasjonen til å bruke denne.
